@@ -4,6 +4,10 @@
 
 Whether you're here to contribute to the project or just to peek under the hood, you're in the right place. Let's take a moment to get you comfortable with your surroundings. Use the menu on the right to find topics of interest.
 
+## Requesting Write Access (Adobe Employees)
+
+For Adobe Employees that would like write access to this repository, please follow the instructions found in the [GitHub Adobe Org Management document](https://git.corp.adobe.com/OpenSourceAdvisoryBoard/handbook/blob/master/GitHub-Adobe-Org-Management.md#request-access-to-our-adobe-github-org). When you must indicate a team to which your user should be added, please enter `adobe|UnifiedJS`.
+
 ## Have A Question?
 
 Start by filing an issue in Github. The existing committers on this project work to reach consensus around project direction and issue solutions within issue threads (when appropriate).
