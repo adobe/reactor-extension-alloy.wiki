@@ -2,7 +2,7 @@ Only Adobe employees are eligible to publish new extension versions.
 
 The steps listed below assume the new extension version includes changes from the Alloy standalone library.
 
-1. Fork https://git.corp.adobe.com/AdobeDocs/launch.en, add release notes to `help/extension-reference/web/aep-web-sdk/aep-web-sdk-release-notes.md`, then create a pull request against the main fork.
+1. Fork https://git.corp.adobe.com/AdobeDocs/launch.en, add release notes to `help/extension-reference/web/aep-web-sdk/aep-web-sdk-release-notes.md` (usually determined by looking through merged pull requests and commits), then create a pull request against the main fork.
 1. Ensure you have extension upload rights for the Launch product within the Unified JS Lab Experience Cloud organization. If you need to be given rights or want to make sure you have rights before proceeding, please send a message to the internal `alloy-private-engs` Slack channel and someone with admin rights can help you.
 1. Go to the [Adobe I/O Console](https://console.adobe.io/) and create an integration. Please see [these instructions in the Adobe Launch developer documentation](https://developer.adobelaunch.com/api/guides/access_tokens/#create-a-new-integration) on how to create an Adobe I/O integration for uploading Launch extensions. After completing the instructions, you should have a private key somewhere on your hard drive which you will use later to upload and release the extension.
 1. Open the Alloy extension repository locally.
@@ -22,6 +22,8 @@ The steps listed below assume the new extension version includes changes from th
 1. With the extension promoted to private availability, users of other Launch properties in the Unified JS org that are not configured for extension development will be able to see and upgrade to the new version.
 1. Ensure release notes have been merged and published before continuing to the next step.
 1. Fill out the [Launch Internal Extension Release form](https://adobe.allegiancetech.com/cgi-bin/qwebcorporate.dll?idx=8BTT4F) requesting that the extension be released to public availability.
+1. Once the extension has been released to public availability, it's time to update JIRA. First, for each JIRA issue listed for the release in the [Release Planning wiki](https://wiki.corp.adobe.com/pages/viewpage.action?spaceKey=DMSArchitecture&title=Experience+Edge+Release+Planning), add a fix version of `alloy-0.0.1` where `0.0.1` matches the version you just released. Then add a fix version of `AEP20.11`, where `20` is the current year and `11` is the month.
+1. After fix versions have been added, go to [Releases](https://jira.corp.adobe.com/projects/CORE?selectedItem=com.atlassian.jira.jira-projects-plugin:release-page&status=released-unreleased), click the pertinent Alloy release, and make sure all the relevant issues are included and have been completed. Navigate back to the [Releases](https://jira.corp.adobe.com/projects/CORE?selectedItem=com.atlassian.jira.jira-projects-plugin:release-page&status=released-unreleased), click the `...` next to the Alloy release, and click the "Release" menu option.
 
 
 Congratulations! You've published a new version.
