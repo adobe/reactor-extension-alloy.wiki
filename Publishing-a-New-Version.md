@@ -2,7 +2,7 @@ Only Adobe employees are eligible to publish new extension versions.
 
 The steps listed below assume the new extension version includes changes from the Alloy standalone library.
 
-1. Update release notes. Fork https://git.corp.adobe.com/AdobeDocs/launch.en, add release notes to `help/extension-reference/web/aep-web-sdk/aep-web-sdk-release-notes.md`, then create a pull request against the main fork.
+1. Fork https://git.corp.adobe.com/AdobeDocs/launch.en, add release notes to `help/extension-reference/web/aep-web-sdk/aep-web-sdk-release-notes.md`, then create a pull request against the main fork.
 1. Ensure you have extension upload rights for the Launch product within the Unified JS Lab Experience Cloud organization. If you need to be given rights or want to make sure you have rights before proceeding, please send a message to the internal `alloy-private-engs` Slack channel and someone with admin rights can help you.
 1. Go to the [Adobe I/O Console](https://console.adobe.io/) and create an integration. Please see [these instructions in the Adobe Launch developer documentation](https://developer.adobelaunch.com/api/guides/access_tokens/#create-a-new-integration) on how to create an Adobe I/O integration for uploading Launch extensions. After completing the instructions, you should have a private key somewhere on your hard drive which you will use later to upload and release the extension.
 1. Open the Alloy extension repository locally. 
