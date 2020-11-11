@@ -1,5 +1,3 @@
-# Testing
-
 Please see the [Development Scripts](https://github.com/adobe/alloy/wiki/Development-Scripts) for descriptions of the various test scripts that are available for use.
 
 ## Manually Testing Views Using The Local Sandbox
