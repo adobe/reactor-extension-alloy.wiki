@@ -68,7 +68,7 @@ Once the environment variables are configured, tests that require authentication
 
 When writing automated tests, it's likely you'll need to select a DOM element so the test can interact with the element. Where possible, add a `data-test-id` attribute to the element, even if the element already has an `id` attribute that may seem adequate. Then, select the element using an attribute CSS selector (see our helpful [data test ID selectors](../functional/helpers/dataTestIdSelectors.js)).
 
-If the DOM element you are attempting to interact with is a [React-Spectrum](https://react-spectrum.corp.adobe.com/) component or part of a React-Spectrum component, you may find our [spectrum helpers](../functional/helpers/spectrum.js) useful. When using the spectrum helpers, you can pass the element's "test ID" (the value of the element's `data-test-id` attribute) directly into the helper and it will automatically select the element using the `data-test-id` attribute.
+If the DOM element you are attempting to interact with is a [React-Spectrum](https://react-spectrum.corp.adobe.com/) component or part of a React-Spectrum component, you may find our [spectrum helpers](https://github.com/adobe/reactor-extension-alloy/blob/main/test/functional/helpers/spectrum.js) useful. When using the spectrum helpers, you can pass the element's "test ID" (the value of the element's `data-test-id` attribute) directly into the helper and it will automatically select the element using the `data-test-id` attribute.
 
 Values of `data-test-id` attributes should follow these standards:
 
