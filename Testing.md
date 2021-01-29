@@ -73,6 +73,6 @@ If the DOM element you are attempting to interact with is a [React-Spectrum](htt
 Values of `data-test-id` attributes should follow these standards:
 
 * Should be camelCased. Example: `resourceUsageDialog`
-* Should end in `Field` if the element in some component intended for user input (textfield, select, radio, checkbox, etc.). Example: `instanceNameField`
-* Should end in `Button` if the element is as button that allows the user to take some action. Example: `addIdentityButton`
+* Should end in `Field` if the element is a component intended for user input (textfield, select, radio, checkbox, etc.). Example: `instanceNameField`
+* Should end in `Button` if the element is a button that allows the user to take some action. Example: `addIdentityButton`
 * Should integrate the index before the `Field` or `Button` suffix if an element is repeated multiple times. Example: `hashEnabled1Field`, `hashEnabled2Field`, `hashEnabled3Field`
