@@ -32,11 +32,13 @@ Some views may require authentication as well. When the extension runs inside La
 
 1. Log into Launch.
 1. Ensure you're on the org you'd like to be testing with.
-1. Open the browser console and run the following command to retrieve the user access token: `copy(window.adobeIMS.getAccessToken())`
+1. Open the browser console.
+1. Switch the active window in the console from `top` to `Main Content` (this is the Launch iframe embedded within the Adobe shell).
+1. Run the following command to copy the user access token to your clipboard: `copy(window.adobeIMS.getAccessToken())`
 1. Open the local testing sandbox.
 1. Click on the Init tab on the right side of the screen.
 1. Paste the access token as the value for the `imsAccess` property.
-1. Go back to the browser and run the following command to retrieve the org ID: `copy(user.corpId)`
+1. Go back to the browser and run the following command to retrieve the org ID: `copy(userData.profile.attributes.activeOrg)`
 1. Go back to the local testing sandbox.
 1. Paste the org ID as the value for the `orgId` property.
 1. Click the "Init" button. You may also need to refresh your browser before the view begins working correctly.
