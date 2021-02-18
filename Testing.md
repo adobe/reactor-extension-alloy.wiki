@@ -34,7 +34,7 @@ Some views may require authentication as well. When the extension runs inside La
 1. Ensure you're on the org you'd like to be testing with.
 1. Open the browser console.
 1. Switch the active window in the console from `top` to `Main Content` (this is the Launch iframe embedded within the Adobe shell).
-1. Run the following command to copy the user access token to your clipboard: `copy(window.adobeIMS.getAccessToken())`
+1. Run the following command to copy the user access token to your clipboard: `copy(userData.imsAccessToken)`
 1. Open the local testing sandbox.
 1. Click on the Init tab on the right side of the screen.
 1. Paste the access token as the value for the `imsAccess` property.
