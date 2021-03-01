@@ -7,6 +7,7 @@ The steps listed below assume the new extension version includes changes from th
 1. Go to the [Adobe I/O Console](https://console.adobe.io/) and create an integration. Please see [these instructions in the Adobe Launch developer documentation](https://developer.adobelaunch.com/api/guides/access_tokens/#create-a-new-integration) on how to create an Adobe I/O integration for uploading Launch extensions. After completing the instructions, you should have a private key somewhere on your hard drive which you will use later to upload and release the extension.
 1. Open the Alloy extension repository locally.
 1. Make sure you're on the `main` branch and have pulled the latest changes.
+1. Make sure package.json references the latest version of alloy. Update to the latest version with `npm update @adobe/alloy` or install a release candidate with `npm install @adobe/alloy@2.4.0-alpha.1`
 1. Run `npm ci` to ensure you have the latest dependencies.
 1. If you followed the steps in [Publishing a New Version](https://github.com/adobe/alloy/wiki/Publishing-a-New-Version) in the Alloy project, you should have a new build of Alloy in the `dist` directory of the Alloy project on your machine. Switch to the Alloy project, open up `dist/reactor/alloy.js`, copy the file's content, then switch back to this Alloy extension project.
 1. Open `src/lib/runAlloy.js`.
