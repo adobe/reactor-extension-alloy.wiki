@@ -22,7 +22,7 @@ The steps listed below assume the new extension version includes changes from th
 
 ## Release a development version
 1. Make sure you're on the `main` branch and have pulled the latest changes.
-1. Make sure package.json references the latest version of alloy. Update to the latest version with `npm update @adobe/alloy`. This should be a regular release version (i.e. no alpha or beta releases).
+1. Make sure package.json references the latest version of alloy. Update to the latest version with `npm install @adobe/alloy@2.5.0` (where 2.5.0 is the latest version of alloy.) This should be a regular release version (i.e. no alpha or beta releases).
 1. Run `npm ci` to ensure you have the latest dependencies.
 1. Manually bump the version in `extension.json` with a prerelease version.
 1. Version and tag the Alloy extension by running `npm version v0.0.1`, where `0.0.1` is whatever version you specified in `extension.json`.
