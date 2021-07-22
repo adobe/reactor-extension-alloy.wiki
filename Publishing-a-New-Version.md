@@ -1,9 +1,61 @@
 Only Adobe employees are eligible to publish new extension versions.
 
-The steps listed below assume the new extension version includes changes from the Alloy standalone library.
+## One week prior
 
-## Setup
-1. Fork https://git.corp.adobe.com/AdobeDocs/launch.en, add release notes to `help/extension-reference/web/aep-web-sdk/aep-web-sdk-release-notes.md` (usually determined by looking through merged pull requests and commits), then create a pull request against the main fork.
+### Update Alloy reference
+Often, the AEP Web SDK and AEP Web SDK Launch extension will be released in tandem. If changes in the extension require an updated Web SDK version, follow these steps:
+
+1. Initialize a new release in Alloy. You may have already done these first 3 steps as part of the Alloy release process.
+1. Drag the Alloy release card to either the "Alpha" or "Beta" column.
+1. Wait for the release to complete. The library must be pushed to NPM before the next step.
+1. In the launch extension repo, run the following command replacing "2.6.0-beta.0" with the version released in the previous step: `npm install @adobe/alloy@2.6.0-beta.0`
+1. Commit the change, open a PR, get reviews, and merge into main.
+
+The automated release process will update this reference whenever a new release occurs. It will updated it to the greatest release number that has the same major, minor, and patch number.
+
+### Build a prerelease version
+1. Navigate to the [Initialize Intended Release Workflow](https://github.com/adobe/reactor-extension-alloy/actions/workflows/initializeRelease.yml) on GitHub. Click "Run workflow".  Choose "main" as the branch, and type in the appropriate release type (major, minor, or patch).
+1. Wait for the workflow to complete.
+1. Navigate to the [Release Project](https://github.com/adobe/reactor-extension-alloy/projects/1). Drag the card that was just created from the "New" column to the "Beta" column.
+
+Once the deploy workflow is complete, you should see the new extension version in Launch under the Unified JS org. Note in order to use this development extension in a property, you must have the advanced option, "Configure for extension development" checked. 
+
+### Pre-release steps
+1. Fork https://git.corp.adobe.com/AdobeDocs/experience-platform.en
+1. Add release notes to `help/edge/extension/web-sdk-ext-release-notes.md`. You can look through merged pull requests and commits, or look at the auto generated notes on the issue that was created to track the release.
+1. Create a pull request against the main fork.
+1. Notify Ben Robison of the intended release date so his team can schedule time for the manual review.
+
+## Week leading up to release
+
+Any new commits or merges to main will trigger a new release build, and a new version pushed to Launch. Complete any testing and bugs fixes during this time.
+
+### Manually trigger new release build
+If you made a change to Alloy without a change to the extension, you will need to manually trigger a new release build. Merges and commits to the extension will do this automatically.
+
+1. Navigate to the [Trigger Release Workflow](https://github.com/adobe/reactor-extension-alloy/actions/workflows/triggerRelease.yml).
+1. Click the Run workflow button, and ensure the "main" branch is selected.
+
+## Day of release
+
+1. If the new extension version depends on a new Alloy version, ensure Alloy has been released.
+1. Drag the release card to the "Release" column.
+1. Wait for the build to complete.
+1. Fill out the [Launch Internal Extension Release form](https://adobe.allegiancetech.com/cgi-bin/qwebcorporate.dll?idx=8BTT4F) requesting that the extension be released to public availability. The extension package ID can be found in the deploy logs.
+1. Tell Ben Robison that the extension is ready to be reviewed.
+1. This is the time to do any last minute testing of the final extension build.
+1. Ensure the release notes pull request has been merged. Launch customers upgrade quickly and like to know what is in the version.
+1. Tell Ben Robison that the extension is ready to be made publicly available.
+
+
+
+
+
+
+
+
+
+## Manual Steps
 1. Ensure you have extension upload rights for the Launch product within the Unified JS Lab Experience Cloud organization. If you need to be given rights or want to make sure you have rights before proceeding, please send a message to the internal `alloy-private-engs` Slack channel and someone with admin rights can help you.
 1. Go to the [Adobe I/O Console](https://console.adobe.io/) and create an integration. Please see [these instructions in the Adobe Launch developer documentation](https://developer.adobelaunch.com/api/guides/access_tokens/#create-a-new-integration) on how to create an Adobe I/O integration for uploading Launch extensions. After completing the instructions, you should have a private key somewhere on your hard drive which you will use later to upload and release the extension.
 
