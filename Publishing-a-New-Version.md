@@ -44,6 +44,20 @@ If you made a change to Alloy without a change to the extension, you will need t
 
 ### Final release steps
 1. Fill out the [Launch Internal Extension Release form](https://adobe.allegiancetech.com/cgi-bin/qwebcorporate.dll?idx=8BTT4F) requesting that the extension be released to public availability.
+  * Your Name:
+  * Experience Cloud Org ID: 97D1F3F459CE0AD80A495CBE@AdobeOrg
+  * Extension Name: Adobe Experience Platform Web SDK
+  * Extension Version Number: i.e. 2.14.1
+  * extension_package ID: (Get this from the build output. It's an ID starting with "EP".)
+  * I have released my extension as a Private extension: Yes (This is part of the automated release process.)
+  * URL for Launch Property with the extension installed: i.e. https://experience.adobe.com/#/@unifiedjslab/sname:prod/data-collection/tags/companies/CO859be22ce3db4e648de0352469cd3df6/properties/PR6ffb88c467ab4e21b06849bff50aa9d0/overview
+  * Please provide a few bullets about the functionality... Copy release notes.
+  * Documentation: https://experienceleague.adobe.com/docs/experience-platform/edge/home.html
+  * Release Notes: i.e. https://git.corp.adobe.com/AdobeDocs/experience-platform.en/pull/3433
+  * Backward Compatibility: Yes
+  * Git Repo: https://github.com/adobe/reactor-extension-alloy
+  * Git Tag (published): i.e. v2.14.1
+  * Git Tag (previous): i.e. v2.14.0
 1. Tell the Launch team that the extension is ready to be reviewed.
 1. This is the time to do any last minute testing of the final extension build.
 1. Ensure the release notes pull request has been merged. Launch customers upgrade quickly and like to know what is in the version.
