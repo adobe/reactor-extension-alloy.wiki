@@ -43,7 +43,7 @@ If you made a change to Alloy without a change to the extension, you will need t
 1. Wait for the build to complete.
 
 ### Final release steps
-1. Fill out the [Launch Internal Extension Release form](https://adobe.allegiancetech.com/cgi-bin/qwebcorporate.dll?idx=8BTT4F) requesting that the extension be released to public availability.
+1. Fill out the [Launch Internal Extension Release form](https://experiencecloudpanel.adobe.com/c/r/DCExtensionReleaseRequest) requesting that the extension be released to public availability.
   * Your Name:
   * Experience Cloud Org ID: 97D1F3F459CE0AD80A495CBE@AdobeOrg
   * Extension Name: Adobe Experience Platform Web SDK
