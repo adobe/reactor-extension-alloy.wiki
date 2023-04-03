@@ -8,7 +8,7 @@ Often, the AEP Web SDK and AEP Web SDK Launch extension will be released in tand
 1. Initialize a new release in Alloy. You may have already done these first 3 steps as part of the Alloy release process.
 1. Drag the Alloy release card to either the "Alpha" or "Beta" column.
 1. Wait for the release to complete. The library must be pushed to NPM before the next step.
-1. In the launch extension repo, run the following command replacing "2.6.0-beta.0" with the version released in the previous step: `npm install @adobe/alloy@2.6.0-beta.0`
+1. In the launch extension repo, run the following command: `npm install @adobe/alloy@next`
 1. Commit the change, open a PR, get reviews, and merge into main.
 
 The automated release process will update this reference whenever a new release occurs. It will update it to the greatest release number that has the same major, minor, and patch number.
@@ -21,10 +21,10 @@ The automated release process will update this reference whenever a new release 
 Once the deploy workflow is complete, you should see the new extension version in Launch under the Unified JS org.
 
 ### Pre-release steps
-1. Fork https://git.corp.adobe.com/AdobeDocs/experience-platform.en
-1. Add release notes to `help/edge/extension/web-sdk-ext-release-notes.md`. You can look through merged pull requests and commits, or look at the auto generated notes on the issue that was created to track the release.
-1. Create a pull request against the main fork.
-1. Notify the Launch team of the intended release date so they can schedule time for the manual review.
+1. Check the release notes on GitHub for the alpha and beta releases. Remove anything that shouldn't be user facing by adding the label "ignore-for-release" to the PRs. Update the title of any other PRs with something that is user facing (try to use past tense.) For any releases that should be updated, you can re-generate the release notes by: edit the release, delete the existing notes, click the auto-generate button, click save.
+1. Ping Vlad Falon on the alloy-docs slack channel with a link to the release notes on GitHub, along with the intended release date. Ask him to create a release notes PR.
+1. Test features and fix any bugs with pull requests. New commits on main will trigger a new alpha version automatically.
+1. Notify the Launch team of the intended release date so they can schedule time for the manual review. (They need about a week head's up)
 
 ## Week leading up to release
 
