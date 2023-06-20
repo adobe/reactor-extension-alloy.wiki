@@ -52,6 +52,7 @@ If you made a change to Alloy without a change to the extension, you will need t
   * I have released my extension as a Private extension: Yes (This is part of the automated release process.)
   * URL for Launch Property with the extension installed: i.e. https://experience.adobe.com/#/@unifiedjslab/sname:prod/data-collection/tags/companies/CO859be22ce3db4e648de0352469cd3df6/properties/PR6ffb88c467ab4e21b06849bff50aa9d0/overview
   * Please provide a few bullets about the functionality... Copy release notes.
+  * Exchange listing URL: https://exchange.adobe.com/experiencecloud.details.106387.aep-web-sdk.html
   * Documentation: https://experienceleague.adobe.com/docs/experience-platform/edge/home.html
   * Release Notes: i.e. https://git.corp.adobe.com/AdobeDocs/experience-platform.en/pull/3433
   * Backward Compatibility: Yes
