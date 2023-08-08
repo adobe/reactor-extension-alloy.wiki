@@ -24,7 +24,7 @@ Once the deploy workflow is complete, you should see the new extension version i
 1. Check the release notes on GitHub for the alpha and beta releases. Remove anything that shouldn't be user facing by adding the label "ignore-for-release" to the PRs. Update the title of any other PRs with something that is user facing (try to use past tense.) For any releases that should be updated, you can re-generate the release notes by: edit the release, delete the existing notes, click the auto-generate button, click save.
 1. Ping Vlad Falon on the alloy-docs slack channel with a link to the release notes on GitHub, along with the intended release date. Ask him to create a release notes PR.
 1. Test features and fix any bugs with pull requests. New commits on main will trigger a new alpha version automatically.
-1. Notify the Launch team of the intended release date so they can schedule time for the manual review. (They need about a week head's up)
+1. Notify the Launch team in [#launch-runtime](https://adobe-launch.slack.com/archives/C025KF4R1JT) of the intended release date so they can schedule time for the manual review. (They need about a week head's up)
 
 ## Week leading up to release
 
@@ -62,7 +62,7 @@ If you made a change to Alloy without a change to the extension, you will need t
 1. Tell the Launch team that the extension is ready to be reviewed.
 1. This is the time to do any last minute testing of the final extension build.
 1. Ensure the release notes pull request has been merged. Launch customers upgrade quickly and like to know what is in the version.
-1. Tell the Launch team that the extension is ready to be made publicly available.
+1. Tell the Launch team in [#launch-runtime](https://adobe-launch.slack.com/archives/C025KF4R1JT) that the extension is ready to be made publicly available.
 1. Once the extension has been released to public availability, it's time to update JIRA. First, for each JIRA issue listed for the release in the [Release Planning wiki](https://wiki.corp.adobe.com/pages/viewpage.action?spaceKey=DMSArchitecture&title=Experience+Edge+Release+Planning), add a fix version of `alloy-0.0.1`, where `0.0.1` matches the version you just released. If the issue is a customer facing feature, it should be reported to Adobe Experience Platform management and in the Adobe Experience Platform release notes by adding a fix version of `AEP20.11`, where `20` is the current year and `11` is the month, and adding text to the Public Comment field reflecting what you want displayed as the release note.
 1. After fix versions have been added, go to [Releases](https://jira.corp.adobe.com/projects/CORE?selectedItem=com.atlassian.jira.jira-projects-plugin:release-page&status=released-unreleased), click the pertinent Alloy release, and make sure all the relevant issues are included and have been completed. Navigate back to the [Releases](https://jira.corp.adobe.com/projects/CORE?selectedItem=com.atlassian.jira.jira-projects-plugin:release-page&status=released-unreleased), click the `...` next to the Alloy release, and click the "Release" menu option.
 
